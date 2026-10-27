@@ -36,7 +36,7 @@ Antes de la universidad trabajé más de 3 años en proyectos de telecomunicacio
 
 ## 🎯 Ahora mismo
 
-- Fase 1 de mi plan de estudio: **Python desde cero, con práctica diaria** (mis commits están en [`data-engineering-journey`](https://github.com/Jflorez29-r/data-engineering-journey))
+- Fase 1 de mi plan de estudio: **Python desde cero, con práctica diaria** (mis commits diarios están en un repositorio de estudio)
 - Después: SQL + PostgreSQL → pandas y APIs → data warehouse → Databricks / PySpark
 - Inglés: nivel B1, en mejora
 
