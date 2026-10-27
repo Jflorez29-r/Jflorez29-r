@@ -1,7 +1,7 @@
 <!-- Encabezado animado -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f2027,50:203a43,100:2c5364&text=Junior%20Fl%C3%B3rez&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Aspiring%20Data%20Engineer&descAlignY=58&descSize=20" alt="Junior Flórez – Aspiring Data Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f2027,50:203a43,100:2c5364&text=Junior%20Fl%C3%B3rez&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Aspiring%20Data%20Engineer&descAlignY=58&descSize=20" alt="Junior Florez – Aspiring Data Engineer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2C5364&center=true&vCenter=true&width=560&lines=Python+%C2%B7+SQL+%C2%B7+PostgreSQL;Systems+Engineering+%40+UNAL+Medell%C3%ADn;Learning+to+extract%2C+transform+and+validate+data" alt="Typing SVG" />
