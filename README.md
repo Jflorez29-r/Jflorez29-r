@@ -1,76 +1,57 @@
-# Hey, I'm Junior
+<!-- Encabezado animado -->
+<div align="center">
 
-**Aspiring Data Engineer** | Python · SQL · FastAPI · PostgreSQL  
-Building the technical foundation to work with data pipelines and backend systems at scale.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f2027,50:203a43,100:2c5364&text=Junior%20Fl%C3%B3rez&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Aspiring%20Data%20Engineer&descAlignY=58&descSize=20" alt="Junior Flórez – Aspiring Data Engineer" />
 
----
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=2C5364&center=true&vCenter=true&width=560&lines=Python+%C2%B7+SQL+%C2%B7+PostgreSQL;Systems+Engineering+%40+UNAL+Medell%C3%ADn;Learning+to+extract%2C+transform+and+validate+data" alt="Typing SVG" />
+</a>
 
-## 🎯 What I'm doing
-
-I'm currently 4 months into a structured 6-month self-directed program focused on 
-Data Engineering fundamentals. Every week has a deliverable. Every concept is earned 
-before moving to the next tool.
-
-**Current focus:** Raw Python + PostgreSQL — no ORMs, no shortcuts.
+</div>
 
 ---
 
-## 🛠️ Technical Stack
+## 👋 Hola, soy Junior
 
-**Core:**
-- Python 3.11+ — generators, decorators, context managers, OOP
-- PostgreSQL — schema design, transactions, indexing, EXPLAIN ANALYZE
-- FastAPI — layered architecture (routers / services / repositories)
-- SQLAlchemy ORM · Alembic migrations · Docker
+Estudiante de 7º semestre de Ingeniería de Sistemas e Informática en la **Universidad Nacional de Colombia (Medellín)**.
+Antes de la universidad trabajé más de 3 años en proyectos de telecomunicaciones (Huawei, WOM), donde llevaba el control de actividades y validaba la calidad de la documentación técnica. Hoy aplico esa misma obsesión por los datos limpios y exactos a la **ingeniería de datos**.
 
-**Data:**
-- ETL pipelines from scratch — CSV ingestion, validation, transformation
-- Data profiling and cleaning without pandas (yet)
-- Idempotent ingestion patterns
+## 🛠️ Con qué practico
 
-**Fundamentals:**
-- Data Structures & Algorithms — daily practice on LeetCode
-- ACID, idempotency, SRP, composition over inheritance
-- Git workflow · Testing with pytest · REST API design
+<p>
+  <img src="https://skillicons.dev/icons?i=python,postgres,sqlite,java,git,github,vscode" alt="Tech stack" />
+</p>
 
----
+- **Python:** estructuras de datos, funciones, archivos CSV, pruebas con `pytest`
+- **SQL / PostgreSQL:** consultas, joins, agregaciones, modelado relacional
+- **Estadística y matemáticas:** base académica sólida; además doy tutorías de matemáticas y programación
 
-## 📦 What I'm building
+## 📦 Proyectos
 
-### Data Ingestion API *(Month 4 — in progress)*
-FastAPI + PostgreSQL + Docker. Receives CSV files, validates, stores with idempotent 
-ingestion, exposes reporting endpoints. Built to show the full data flow from raw file 
-to queryable database.
+| Proyecto | Qué hace | Stack |
+|---|---|---|
+| [`etl-limpieza-transacciones`](https://github.com/Jflorez29-r/etl-limpieza-transacciones) | Lee un CSV sucio, valida 5 campos, normaliza los datos buenos y guarda los rechazados con el motivo | Python · pytest |
+| [`leetcode-solutions`](https://github.com/Jflorez29-r/leetcode-solutions) | Práctica de algoritmos y estructuras de datos | Python |
+| 🏁 *Pipeline y data warehouse con datos de Fórmula 1* | **En construcción** | Python · PostgreSQL |
 
-### Data Processing Pipeline *(Month 6 — planned)*
-Pipeline with guaranteed idempotency via MD5 hashing. Background processing, Redis 
-cache, structured logging. Learned why this matters the hard way at AgentSprint 2025.
+## 🎯 Ahora mismo
 
-### DSA Solutions
-Daily algorithm practice — documented with pattern identification, pseudocode, and 
-Big O analysis.  
-→ [dsa-solutions](https://github.com/Jflorez29-r) *(in progress)*
+- Fase 1 de mi plan de estudio: **Python desde cero, con práctica diaria** (mis commits están en [`data-engineering-journey`](https://github.com/Jflorez29-r/data-engineering-journey))
+- Después: SQL + PostgreSQL → pandas y APIs → data warehouse → Databricks / PySpark
+- Inglés: nivel B1, en mejora
 
----
+## 📊 Actividad
 
-## 📊 Roadmap
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jflorez29-r&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Jflorez29-r&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+</div>
 
-| Month | Focus | Status |
-|-------|-------|--------|
-| 1–2 | Python fundamentals · PostgreSQL · FastAPI |🔄  In progress |
-| 3–4 | Auth · Testing · Docker · Project 1 | 🔄 In progress |
-| 5–6 | Redis · Observability · Project 2 · Job search | ⏳ Planned |
+## 🤝 Contacto
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Junior%20Fl%C3%B3rez-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-junior-florez-rivera-41a87a27b)
+[![Gmail](https://img.shields.io/badge/Email-juniorflorezrivera3%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:juniorflorezrivera3@gmail.com)
 
-## 🤝 Let's connect
-
-- **GitHub:** [@Jflorez29-r](https://github.com/Jflorez29-r)
-- **Email:** juniorflorezrivera3@gmail.com
-- **LinkedIn:** *www.linkedin.com/in/
-rafael-junior-florez-rivera-41a87a27b*
-
----
-
-*Systems Engineering student · Medellín, Colombia*  
-*Building in public. Come back in 6 months.* 🚀
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2c5364,100:0f2027&section=footer" alt="" />
+</div>
