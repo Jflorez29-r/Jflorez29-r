@@ -40,8 +40,9 @@ Antes de la universidad trabajé más de 3 años en proyectos de telecomunicacio
 
 ## 🎯 Ahora mismo
 
-- Fase 1 de mi plan de estudio: **Python desde cero, con práctica diaria** (mis commits diarios están en un repositorio de estudio)
-- Después: SQL + PostgreSQL → pandas y APIs → data warehouse → Databricks / PySpark
+- Mi foco es la **ingeniería de datos**: reforzando Python y SQL con práctica diaria, rumbo a mi proyecto principal, un pipeline y data warehouse con datos de Fórmula 1
+- Ruta: SQL + PostgreSQL → pandas y APIs → data warehouse → Databricks / PySpark
+- Este semestre cursé **Introducción a la Inteligencia Artificial** en la UNAL; publiqué mis talleres y prácticas como registro de lo que aprendí ([ver sitio](https://jflorez29-r.github.io/intro-inteligencia-artificial-unal/))
 - Inglés: nivel B1, en mejora
 
 ## 📊 Actividad
