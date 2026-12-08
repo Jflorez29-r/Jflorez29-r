@@ -28,11 +28,15 @@ Antes de la universidad trabajé más de 3 años en proyectos de telecomunicacio
 
 ## 📦 Proyectos
 
+<a href="https://jflorez29-r.github.io/analitica-datos-unal/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portafolio%20de%20Anal%C3%ADtica-ver%20sitio%20interactivo-2c5364?style=for-the-badge" alt="Portafolio de Analítica"></a>
+<a href="https://github.com/Jflorez29-r/analitica-datos-unal"><img src="https://img.shields.io/badge/c%C3%B3digo-analitica--datos--unal-0f2027?style=for-the-badge&logo=github" alt="Repositorio de Analítica"></a>
+<br>
 <a href="https://jflorez29-r.github.io/intro-inteligencia-artificial-unal/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portafolio%20de%20IA-ver%20sitio%20interactivo-2c5364?style=for-the-badge" alt="Portafolio de IA"></a>
 <a href="https://github.com/Jflorez29-r/intro-inteligencia-artificial-unal"><img src="https://img.shields.io/badge/c%C3%B3digo-intro--inteligencia--artificial--unal-0f2027?style=for-the-badge&logo=github" alt="Repositorio"></a>
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
+| [`analitica-datos-unal`](https://github.com/Jflorez29-r/analitica-datos-unal) · [🌐 sitio](https://jflorez29-r.github.io/analitica-datos-unal/) | 30 trabajos de Fundamentos de Analítica y Analítica Descriptiva (UNAL): ingesta de texto semiestructurado, limpieza, SQL, k-anonimato, cohortes, un pipeline bibliométrico de 20 pasos sobre Scopus y un dashboard en Streamlit · 72 tests en CI | Python · pandas · SQLite · Plotly · Streamlit |
 | [`intro-inteligencia-artificial-unal`](https://github.com/Jflorez29-r/intro-inteligencia-artificial-unal) · [🌐 sitio](https://jflorez29-r.github.io/intro-inteligencia-artificial-unal/) | 11 trabajos del curso de IA (UNAL): sistemas expertos y ontologías, ML con 8 escenarios de preprocesamiento verificados (F1 0.873) y un agente LangGraph que genera y evalúa imágenes | Python · scikit-learn · TensorFlow · LangChain |
 | [`etl-limpieza-transacciones`](https://github.com/Jflorez29-r/etl-limpieza-transacciones) | Lee un CSV sucio, valida 5 campos, normaliza los datos buenos y guarda los rechazados con el motivo | Python · pytest |
 | [`leetcode-solutions`](https://github.com/Jflorez29-r/leetcode-solutions) | Práctica de algoritmos y estructuras de datos | Python |
@@ -42,7 +46,7 @@ Antes de la universidad trabajé más de 3 años en proyectos de telecomunicacio
 
 - Mi foco es la **ingeniería de datos**: reforzando Python y SQL con práctica diaria, rumbo a mi proyecto principal, un pipeline y data warehouse con datos de Fórmula 1
 - Ruta: SQL + PostgreSQL → pandas y APIs → data warehouse → Databricks / PySpark
-- Este semestre cursé **Introducción a la Inteligencia Artificial** en la UNAL; publiqué mis talleres y prácticas como registro de lo que aprendí ([ver sitio](https://jflorez29-r.github.io/intro-inteligencia-artificial-unal/))
+- Este semestre cursé **Fundamentos de Analítica** y **Analítica Descriptiva** ([ver sitio](https://jflorez29-r.github.io/analitica-datos-unal/)), además de **Introducción a la Inteligencia Artificial** ([ver sitio](https://jflorez29-r.github.io/intro-inteligencia-artificial-unal/)) en la UNAL; publiqué mis laboratorios, talleres y proyectos como registro de lo que aprendí
 - Inglés: nivel B1, en mejora
 
 ## 📊 Actividad
