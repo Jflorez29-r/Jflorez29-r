@@ -28,8 +28,12 @@ Antes de la universidad trabajé más de 3 años en proyectos de telecomunicacio
 
 ## 📦 Proyectos
 
+<a href="https://jflorez29-r.github.io/intro-inteligencia-artificial-unal/"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portafolio%20de%20IA-ver%20sitio%20interactivo-2c5364?style=for-the-badge" alt="Portafolio de IA"></a>
+<a href="https://github.com/Jflorez29-r/intro-inteligencia-artificial-unal"><img src="https://img.shields.io/badge/c%C3%B3digo-intro--inteligencia--artificial--unal-0f2027?style=for-the-badge&logo=github" alt="Repositorio"></a>
+
 | Proyecto | Qué hace | Stack |
 |---|---|---|
+| [`intro-inteligencia-artificial-unal`](https://github.com/Jflorez29-r/intro-inteligencia-artificial-unal) · [🌐 sitio](https://jflorez29-r.github.io/intro-inteligencia-artificial-unal/) | 11 trabajos del curso de IA (UNAL): sistemas expertos y ontologías, ML con 8 escenarios de preprocesamiento verificados (F1 0.873) y un agente LangGraph que genera y evalúa imágenes | Python · scikit-learn · TensorFlow · LangChain |
 | [`etl-limpieza-transacciones`](https://github.com/Jflorez29-r/etl-limpieza-transacciones) | Lee un CSV sucio, valida 5 campos, normaliza los datos buenos y guarda los rechazados con el motivo | Python · pytest |
 | [`leetcode-solutions`](https://github.com/Jflorez29-r/leetcode-solutions) | Práctica de algoritmos y estructuras de datos | Python |
 | 🏁 *Pipeline y data warehouse con datos de Fórmula 1* | **En construcción** | Python · PostgreSQL |
